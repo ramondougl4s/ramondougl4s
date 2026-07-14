@@ -1,6 +1,6 @@
 # Hi 👋, I'm Ramon Douglas
 
-🚀 **Systems Analysis and Development Student!**  
+🚀 **Program enthusiast!**  
 🇧🇷 Brazil
 
 I'm in the initial phase of programming, I'm still looking for knowledge to improve my skills more and more.
